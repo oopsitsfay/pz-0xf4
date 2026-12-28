@@ -1,0 +1,117 @@
+trait,value,tier,count,percent
+Eyes,Red Lasers,Rare,8,0.8%
+Holding,Money Gun,Rare,8,0.8%
+Headwear,Devil Horns,Rare,8,0.8%
+Skin,Ghost,Rare,8,0.8%
+Background,World On Fire,Rare,8,0.8%
+Headwear,Wizard Hat,Rare,9,0.9%
+Skin,Rainbow,Rare,9,0.9%
+Holding,Golden Bull,Rare,9,0.9%
+Skin,Solid Gold,Rare,9,0.9%
+Eyes,Green Lasers,Rare,9,0.9%
+Headwear,Space Helmet,Rare,10,1.0%
+Holding,Lightning Bolt,Rare,10,1.0%
+Skin,Diamond Skin,Rare,10,1.0%
+Eyes,Burning Eyes,Rare,10,1.0%
+Headwear,Golden Laurel,Rare,11,1.1%
+Background,Money Rain,Rare,11,1.1%
+Eyes,Galaxy Eyes,Rare,11,1.1%
+Skin,Zombie,Rare,11,1.1%
+Eyes,Third Eye,Rare,12,1.2%
+Headwear,Head On Fire,Rare,12,1.2%
+Background,On The Moon,Rare,12,1.2%
+Skin,Galaxy,Rare,12,1.2%
+Background,God Candle,Rare,13,1.3%
+Holding,Trident,Rare,13,1.3%
+Skin,Chrome,Rare,13,1.3%
+Headwear,Crown,Rare,13,1.3%
+Skin,Lava,Rare,14,1.4%
+Background,Matrix Code,Rare,14,1.4%
+Headwear,Halo,Rare,14,1.4%
+Holding,God Candle Sword,Rare,14,1.4%
+Holding,Briefcase,Meme,31,3.1%
+Eyes,X Eyes,Meme,31,3.1%
+Headwear,Tinfoil Hat,Meme,35,3.5%
+Eyes,Monocle,Meme,38,3.8%
+Headwear,Traffic Cone,Meme,38,3.8%
+Holding,Cash Stack,Meme,39,3.9%
+Headwear,Party Cone,Meme,40,4.0%
+Eyes,Candle Eyes,Meme,40,4.0%
+Headwear,Rain Cloud,Meme,42,4.2%
+Headwear,Hard Hat,Meme,42,4.2%
+Holding,Money Bag,Meme,43,4.3%
+Mouth,Screaming,Base,49,4.9%
+Eyes,Rekt Spirals,Meme,50,5.0%
+Headwear,Bucket Hat,Meme,50,5.0%
+Eyes,Star Struck,Meme,50,5.0%
+Background,Ice,Base,51,5.1%
+Headwear,Cat Ears,Meme,52,5.2%
+Headwear,BULL Headband,Meme,52,5.2%
+Holding,Moon Balloon,Meme,54,5.4%
+Headwear,Frog Hat,Meme,54,5.4%
+Holding,Gold Bars,Meme,57,5.7%
+Eyes,Pixel Shades,Meme,59,5.9%
+Background,Tomato,Base,60,6.0%
+Headwear,Headphones,Meme,60,6.0%
+Mouth,Bubble Gum,Meme,60,6.0%
+Headwear,Cowboy Hat,Meme,60,6.0%
+Background,Night,Base,60,6.0%
+Holding,Champagne,Meme,60,6.0%
+Mouth,Pacifier,Meme,60,6.0%
+Skin,Mint,Base,61,6.1%
+Mouth,Drooling,Meme,61,6.1%
+Skin,Sky,Base,61,6.1%
+Mouth,Gold Grill,Meme,61,6.1%
+Headwear,Just The Curl,Base,61,6.1%
+Background,Sky,Base,61,6.1%
+Skin,Peach,Base,62,6.2%
+Headwear,Propeller Cap,Meme,62,6.2%
+Holding,Red Candle,Meme,62,6.2%
+Headwear,Top Hat,Meme,63,6.3%
+Eyes,3D Glasses,Meme,63,6.3%
+Holding,Rocket,Meme,64,6.4%
+Background,Butter,Base,65,6.5%
+Eyes,Heart Eyes,Meme,65,6.5%
+Background,Lilac,Base,66,6.6%
+Headwear,HODL Cap,Meme,67,6.7%
+Holding,Empty Hands,Base,67,6.7%
+Mouth,Wobbly,Base,67,6.7%
+Holding,Instant Noodles,Meme,68,6.8%
+Background,Rose,Base,68,6.8%
+Holding,Protest Sign,Meme,69,6.9%
+Eyes,Cooked,Base,69,6.9%
+Background,Lime,Base,70,7.0%
+Skin,Butter,Base,70,7.0%
+Background,Paper,Base,70,7.0%
+Background,Fog,Base,70,7.0%
+Background,Bubblegum,Base,71,7.1%
+Background,Tangerine,Base,71,7.1%
+Skin,Bubble,Base,71,7.1%
+Mouth,Gritted,Base,71,7.1%
+Holding,Phone Chart,Meme,71,7.1%
+Headwear,Beanie,Meme,72,7.2%
+Headwear,Bull Horns,Meme,73,7.3%
+Eyes,Dollar Eyes,Meme,74,7.4%
+Background,Aqua,Base,78,7.8%
+Eyes,Big Shades,Meme,80,8.0%
+Eyes,Side Eye,Base,80,8.0%
+Skin,Lilac,Base,80,8.0%
+Eyes,Locked In,Base,81,8.1%
+Background,Gold,Base,81,8.1%
+Eyes,No Sleep,Base,81,8.1%
+Holding,Coffee,Meme,82,8.2%
+Mouth,Flat,Base,85,8.5%
+Holding,Green Candle,Meme,86,8.6%
+Mouth,Cigar,Meme,87,8.7%
+Eyes,Wide,Base,89,8.9%
+Holding,Diamond,Meme,93,9.3%
+Mouth,Big Grin,Base,94,9.4%
+Mouth,Tongue Out,Base,95,9.5%
+Mouth,Rose,Meme,99,9.9%
+Mouth,Smirk,Base,111,11.1%
+Neck,Bow Tie,Meme,113,11.3%
+Neck,Red Tie,Meme,118,11.8%
+Neck,Scarf,Meme,218,21.8%
+Neck,Gold Chain,Meme,250,25.0%
+Neck,Bare,Base,301,30.1%
+Skin,Paper,Base,509,50.9%
