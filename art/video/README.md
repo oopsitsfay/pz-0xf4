@@ -9,3 +9,13 @@ FONTS=<node_modules/@fontsource> bash run.sh frames
 python3 pilot_sound.py voice-tests/A-nervous-whisper.mp3 sound.wav
 ffmpeg -framerate 30 -i frames/f%04d.jpg -i sound.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -ar 44100 -shortest -movflags +faststart short.mp4
 ```
+
+## Short 2, "loading"
+
+`rig.cjs` now holds the whole crew (`who: 'wick'`, `'soon'`, `'stone'`, `'march'`, `'topp'`, `'monty'`). `stage.cjs` and `synth.py` are shared by every new Short.
+
+```
+FONTS=<node_modules/@fontsource> bash short.sh loading.cjs frames
+python3 loading_sound.py sound.wav
+```
+then the same ffmpeg line. Voices: Bullgy is A (Timmy), March is C (Axel, `RIxlkEgVTlW2XuYWyYjL`). `voice_env.py` turns a recording into mouth movement.
