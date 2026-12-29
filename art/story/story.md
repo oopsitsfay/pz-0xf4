@@ -28,7 +28,7 @@ He sat up in bed until the sun came through the window, holding the phone in bot
 The poster, which had seen a good week, said nothing.
 ## Episode 2: The Dip
 @e2
-There is a noodle bar at the end of Candle Street called The Dip. It has one long table, six stools and an old television on the wall that shows the chart all day with the sound off. The food is cheap and gets cheaper after four. Everybody Bullgy knew in the world was there for breakfast.
+There is a noodle bar at the end of Candle Street called The Dip. It has one long table, six stools and an old television on the wall that shows the chart all day with the sound off. The food is cheap and gets cheaper after four. Everybody Bullgy knew in the world was there for breakfast. They had met in a chat, years ago, saying good morning to strangers. It had taken them a long time to find out that they all lived on the same street.
 
 He put the phone in the middle of the table.
 
@@ -102,62 +102,96 @@ Nobody laughed. The television flickered. Rain fell quietly on Topp.
 
 "Or he's making it up," said Monty.
 
-"Or," said Wick, "it isn't in the phone at all. It's a place. The phone's just picking it up. We have to go and find where it lives."
+"Or," said Wick, "it's a sign. Something is coming. Something big, and it's coming to this street." He put down his toast. "What's on Thursday?"
+
+They all thought about Thursday.
+
+"Blorp," whispered Soon. "It's the Blorp airdrop."
 
 This was a very stupid idea. But Bullgy looked along the table and saw that all of them had leaned in. Soon had both hands on her hat. Topp had stopped eating. Even Stone had moved, about an inch, and seemed shocked by it.
 
-It had been a long red year. Nobody had asked them to go anywhere.
+It had been a long red year. It was nice to have a Thursday.
 
-"I'll need snacks," said Topp.
-## Episode 5: The Map
+"I'll bring snacks," said Topp.
+## Episode 5: Allocation
 @e5
-Monty had a map.
+The Blorp airdrop checker opened at noon.
 
-He mentioned it casually, the way one mentions a boat. It had been in his family for generations. It showed the resting place of the One Green Candle, and he had never spoken of it because he had promised his grandfather, on a yacht.
+Nobody could say exactly what Blorp was. It was going to change something. For eleven months Bullgy had done the tasks. He had clicked the daily button. He had bridged there and bridged back. He had said *gm* in the Blorp chat three hundred and thirty-four mornings in a row, twice with a fever. He had a spreadsheet.
 
-"How much?" said Bullgy.
+To warm up, he checked another project first. He had never used it. He had never heard of it until that morning. He put in his address and shut his eyes.
 
-"I couldn't possibly," said Monty. "Forty."
+*Not eligible.*
 
-Bullgy paid forty. Wick paid forty-five because it was going up. Topp got there last, when it was ninety, and bought three.
+"Unbelievable," said Bullgy. "After everything."
 
-They set off up the hill behind Candle Street in a line. The map was very good at the start. It had a drawing of The Dip, and of the hill, and a dotted line. After that it became mostly mood. There was a mountain labelled *Resistance*. There was a sea monster.
+"What did you do for them?" said Stone.
 
-"Why does it say *two for one on fish fingers*?" said Topp, who was reading the back.
+"That's not the point." He tried his second address. He tried an old one. He tried the one he had made for the dog.
 
-"Code," said Monty, walking faster.
+Then it was noon, and the whole table bent over their phones.
 
-It got dark. Soon sang a song about getting there, which had only one word. Stone carried her end of nothing, and then, after Topp slipped, she carried Topp. Bullgy shook along at the front with the map held out before him and the phone, for once, deep in his pocket. It was an hour before he noticed that he had not checked it.
+"Nine thousand," said Wick.
 
-He checked it. It was red.
+"Eleven thousand," said Monty, and for once it was true.
 
-"Nearly there!" called Monty from the back, where he appeared to be looking for a way to leave.
-## Episode 6: The Garage
+"Fourteen!" screamed Soon. "Fourteen thousand!"
+
+Stone turned her phone round without a word. She had made one transaction, a year ago, by sitting on it. Twenty thousand.
+
+"What's Blorp?" said March. Topp looked it up for him. March had forty-one thousand.
+
+They all turned to Bullgy, smiling, because he was the one who had told them about it.
+
+"Loading," said Bullgy.
+
+It was not loading. It said 12. He pulled down to refresh. He held the phone up to the window, in case it was a matter of light. Twelve. Not twelve thousand. There was a small animation of confetti.
+
+"How much?" said Soon.
+
+"Good," said Bullgy. "Yes. Really good. So happy for everyone." And his face, which had never kept a secret in its life, went slowly red from the chin up.
+
+Topp waited until the others were ordering champagne. Then he moved his stool closer. "I got a lot," he said quietly. "I only did it because you showed me how. Have half."
+
+"I'm fine," said Bullgy.
+
+It was a kind thing to offer, and he hated it. He carried it home with him like a stone in a shoe.
+## Episode 6: Below Mint
 @e6
-The dotted line ended at a garage.
+With everyone suddenly rich, at least on paper, Monty launched a collection.
 
-It was a small garage, beside a small house, with a small light on in the kitchen. On the door somebody had painted a sun, a long time ago, with a child's idea of how many rays a sun has.
+It was called Distinguished Hats. There were five hundred drawings of hats, no two the same, and the mint price was forty. There was a road map. There was a countdown. In the chat, somebody with a hat for a face wrote *few understand*.
 
-"The resting place," said Wick, and took off his headband.
+Bullgy could not afford one, so he bought three.
 
-Bullgy pulled the door up. Inside were a bicycle, a freezer and eleven cardboard boxes marked MONTY'S HATS.
+They sold out in four minutes. For one minute after that the floor was forty-one, and Bullgy, who was up three dollars, walked round his bedroom like a man who owns boats.
 
-The kitchen door opened. "Monty?" said a voice. "Is that you, love? Have you brought your friends? Have you *eaten*?"
+Then it was thirty-nine.
 
-Nobody said anything for quite a long time.
+"I'm not selling," he told the poster. "I'm in it for the art."
 
-It came out over fish fingers. There was no grandfather with a yacht. There had been no fortune either, or there had, but it was four hundred, and he had made it on a Tuesday and lost it by the Friday, and the hat was from a play. The money he lived on was his mum's. She knew. She had thought he was going to tell them.
+At thirty-five he was in it for the community. At thirty he listed one, only to see. Somebody listed at twenty-nine. He went to twenty-eight. The somebody went to twenty-seven. He went to twenty-six, shaking so hard that he typed it twice, and by midnight the two of them had chased each other down a flight of stairs in the dark, one step at a time, each trying to be the first to lose.
 
-"I drew the map this morning," said Monty. He had taken out the monocle, and his eye looked very young without it. "You were all going somewhere. I wanted to be the one who knew the way."
+He sold all three at six. He had paid forty. He felt, for almost a second, wonderful.
 
-He began to count the money back on to the table. When he reached Topp, Topp closed Monty's hand around it.
+"Who was that?" he said at The Dip in the morning. "Who kept going *under* me?"
 
-"I had a nice walk," said Topp. "I've paid more for worse."
+"That was you?" said Wick.
 
-They went home under a great many stars. No one was angry, not really. But no one was looking for a candle any more, and Bullgy could feel it, like a room after the music stops.
+They looked up who owned the rest. Topp had one, bought at forty-one, the very top. And four hundred and sixty belonged to a single wallet. The name on it was *montys_mum*.
+
+They went round. It was a small house beside a small garage, and in the garage were eleven boxes of drawings, real ones, in felt pen. "Did you like them?" said Monty's mum. "He said people were queuing."
+
+It came out over fish fingers. There was no fortune. There had been one, but it was four hundred, and he had made it on a Tuesday and lost it by the Friday, and the top hat was from a play. He had put in the airdrop, all of it, to buy her hats, so that it would say *sold out*.
+
+"I wanted it to have gone well," said Monty. He had taken out the monocle, and his eye looked very young without it. "I wanted somebody to be able to say they were there."
+
+"I was there," said Topp. "I'm keeping mine. It's a good hat."
+
+Bullgy looked at the drawings. One of his three was on the wall, the blue one with the feather. He had sold it for six, and had never really looked at it until now.
 ## Episode 7: Red
 @e7
-It started on a Monday, before the noodles were hot.
+It started on a Monday, before the noodles were hot. At breakfast Blorp was worth something. By lunch it was worth a coffee, and then it was worth asking for a coffee.
 
 The television at The Dip showed one red candle, then a second, longer one. Then the third came down, and went on coming down, off the bottom of the screen. The owner stood on a stool to see whether there was more television underneath.
 
@@ -165,13 +199,15 @@ The television at The Dip showed one red candle, then a second, longer one. Then
 
 By noon Wick had stopped drawing lines. All his lines went the same way. His toast lay untouched, and he told people it had nothing to say.
 
+Their old chat, the one where they had met, got four hundred messages before noon. *Buy it. It's fine. Is it fine? Who is selling? Dev?* At two there were nine. At three somebody wrote *gm*, out of habit, and nobody answered. After that it was silent.
+
 By four Soon took off her party hat. She set it on the table in front of her. None of them had ever seen the top of her head. She had a small curl there, just like Bullgy's.
 
 "It wasn't going to be soon, was it?" she said.
 
 Stone had not moved all day, but it was a different kind of not moving. A tear had been standing in her eye since lunch, refusing to sell.
 
-Monty had come without the hat and paid for everybody's tea in coins.
+Monty had come without the hat and paid for everybody's tea in coins. Fourteen thousand, nine thousand, twenty thousand: none of them had sold. They had all been waiting for a little more. Bullgy still had his twelve.
 
 Only Topp was just as usual. He went round the table with the noodles, a little for each bowl, with the rain falling softly on his shoulders. He had been here before. He knew where everything was kept.
 
@@ -186,11 +222,11 @@ Wick said that if Soon had not celebrated so early, it would not have heard them
 
 "Stop," said Topp. "Please. Have some—"
 
-"You!" said Bullgy.
+"And you!" said Bullgy.
 
 He had not slept in four days. That is a reason. It is not an excuse, and later he did not use it as one.
 
-"You buy every top. Every single one. You get close to a thing and it falls down. You were in my room that night and it didn't come. You were there on the Friday and it didn't come. Maybe it isn't scared of all of us, Topp. Maybe it's only you."
+"I did eleven months. Every single day. You did it for a week because I *showed* you, and you got all that, and you sat there and offered me half like I was a charity. And you didn't even sell it! You buy every top. Every single one. You get close to a thing and it falls down. You were in my room that night and it didn't come. You were there on the Friday and it didn't come. Maybe it isn't everyone, Topp. Maybe it's only you."
 
 The rain stopped.
 
@@ -221,7 +257,7 @@ March got up. He took a photograph from behind the bread bin and laid it down. I
 
 "Whose wedding is it?" said Bullgy.
 
-"Mine," said March.
+"Mine," said March. "She used to ask me what I was looking at. Then one day she stopped asking. I noticed about a month later."
 
 He took off his dark glasses. Bullgy had never seen him do that. March's eyes were huge. They bulged. They were the exact eyes that Bullgy brushed his teeth in front of every morning.
 
@@ -257,7 +293,11 @@ Bullgy ran across Candle Street in his blanket.
 
 It began, gently, to rain on them both.
 
-There was one left in the box. They rang the others, and the others came: Soon with her hat back on, Wick with bread, Monty with his mum, Stone, who had walked the whole way on purpose, and March in his dressing gown. They stood round the egg cup, all of them, with their faces lit green.
+Topp went to a drawer and came back with an envelope. It had *Bullgy, half* written on it. "I put it aside that day, in case you changed your mind," he said. "I should tell you that it's worth about four dollars now."
+
+Bullgy held it with both hands. It was the biggest allocation he had ever had.
+
+There was one candle left in the box. They rang the others, and the others came: Soon with her hat back on, Wick with bread, Monty with his mum, who had drawn everyone a hat, Stone, who had walked the whole way on purpose, and March in his dressing gown. They stood round the egg cup, all of them, with their faces lit green.
 
 "Is this it?" whispered Soon.
 
