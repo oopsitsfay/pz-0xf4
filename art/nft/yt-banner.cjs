@@ -1,0 +1,15 @@
+// node yt-banner.cjs <gochi.woff2> <luckiest.woff2> <out.png>. Phones show only x 507-2053, y 520-920: everything that matters stays inside.
+const {chromium}=require('playwright');const fs=require('fs');const {draw}=require('./generate.cjs');
+const [,,f1,f2,out]=process.argv;const b64=f=>fs.readFileSync(f).toString('base64');const G=`@font-face{font-family:G;src:url(data:font/woff2;base64,${b64(f1)})}`,TF=`@font-face{font-family:T;src:url(data:font/woff2;base64,${b64(f2)})}`;
+const X=507,Y=520;const base={eyes:'Wide',mouth:'Big Grin',hat:'Bull Horns',held:'Empty Hands',neck:'Bare',skin:'Paper',bg:'Night',pattern:'Plain',blush:'Green',left:'Grab',shaking:false};
+const im=(o,x,y,w)=>`<img src="data:image/svg+xml;base64,${Buffer.from(draw({...base,...o},3).replace(/<rect x="-40" y="-130" width="1100" height="1100" fill="#2a2d46"\/>/,'').replace('<defs>',`<defs><style>${G}text{font-family:G}</style>`)).toString('base64')}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px">`;
+const tx=(s,x,y,z,c)=>`<div style="position:absolute;white-space:nowrap;left:${X+x}px;top:${Y+y}px;font:${z}px/1 G;color:${c}">${s}</div>`;
+const cd=(x,y,h,g)=>{const c=g?'#19a844':'#c44243';return `<div style="position:absolute;left:${X+x+21}px;top:${Y+y-22}px;width:6px;height:${h+44}px;border-radius:3px;background:${c}"></div><div style="position:absolute;left:${X+x}px;top:${Y+y}px;width:48px;height:${h}px;border-radius:5px;background:${c}"></div>`};
+// candles climb from bottom left to the god candle
+let c='';for(let i=-7;i<15;i++){const x=8+i*78,k=x<760?0:(x-760)/390;c+=cd(x,(x<760?352-i*2:352-250*k)+(i%2?0:14),x<760?70:72+(i*31)%34,i==14||(i==12?false:(i+20)%3!=1))}
+const html=`<style>${G}${TF}body{margin:0;width:2560px;height:1440px;position:relative;overflow:hidden;background:repeating-linear-gradient(#0d1f14 0 97px,#1c4029 97px 100px)}</style>${c}
+<div style="position:absolute;left:${X+1158}px;top:${Y+262}px;width:330px;height:1000px;background:#19ff5a;opacity:.22"></div><div style="position:absolute;left:${X+1200}px;top:${Y+282}px;width:246px;height:1000px;box-sizing:border-box;background:#3dff74;border:9px solid #111;border-radius:12px"><div style="position:absolute;left:20px;top:26px;width:13px;height:110px;border-radius:7px;background:#fff"></div></div>
+${im({},X+1150,Y+4,358)}${im({eyes:'Star Struck',hat:'Party Cone',skin:'Mint',left:'Wave'},8,Y+20,330)}${im({eyes:'Big Shades',hat:'Frog Hat',mouth:'Flat',held:'Coffee',skin:'Lilac',blush:'Pink',left:'Down'},2222,Y+20,330)}
+${tx('Bullgy',50,22,205,'#c8ff3d')}${tx('eyes wide. hands shaking. still bullish.',56,270,43,'#fff')}
+<div style="position:absolute;left:${X+600}px;top:${Y+58}px;transform:rotate(-4deg);background:#c8ff3d;border:7px solid #111;outline:4px solid #fff;border-radius:20px;padding:15px 22px 6px;font:48px/1 T;color:#111">NEW SHORTS</div>`;
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:2560,height:1440}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({path:out});await b.close()})();
