@@ -19,3 +19,7 @@ FONTS=<node_modules/@fontsource> bash short.sh loading.cjs frames
 python3 loading_sound.py sound.wav
 ```
 then the same ffmpeg line. Voices: Bullgy is A (Timmy), March is C (Axel, `RIxlkEgVTlW2XuYWyYjL`). `voice_env.py` turns a recording into mouth movement.
+
+## Short 3, "below mint"
+
+Same steps with `below_mint.cjs` and `below_mint_sound.py`. The hat NFT is the `card` function; the staircase gets one step per price (`N`, `hopT`).
