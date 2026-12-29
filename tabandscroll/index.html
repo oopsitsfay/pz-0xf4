@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tab & Scroll Brand Kit</title>
+<meta name="description" content="The official brand kit of Tab & Scroll, the animation brand covering internet, tech and finance.">
+<meta property="og:title" content="Tab & Scroll Brand Kit"><meta property="og:image" content="https://tabandscroll.vercel.app/assets/full/ig-post-2-duo.png">
+<link rel="icon" href="assets/thumb/pfp.webp">
+<style>
+@font-face{font-family:Gochi;src:url(assets/fonts/gochi-hand-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Rubik;src:url(assets/fonts/rubik-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Rubik;font-weight:700;src:url(assets/fonts/rubik-latin-700-normal.woff2);font-display:swap}
+:root{--ink:#111;--red:#FF5A5A;--cyan:#3DE0DC;--pad:clamp(16px,4vw,56px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.5 Rubik,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:Gochi,cursive;font-weight:400;line-height:1}
+a{color:inherit}:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.hero{position:relative;background:linear-gradient(100deg,var(--red) 0 49.7%,var(--ink) 49.7% 50.3%,var(--cyan) 50.3%);border-bottom:4px solid var(--ink);padding:clamp(28px,5vw,64px) var(--pad) 0;text-align:center;overflow:hidden}
+.mark{display:inline-flex;align-items:center;gap:.14em;font:400 clamp(56px,13vw,168px)/.8 Gochi;white-space:nowrap}
+.mark span{background:#fff;border:.045em solid var(--ink);padding:.18em .2em .12em;border-radius:.12em;position:relative}
+.mark .t:before{content:"";position:absolute;left:-.045em;top:-.17em;width:.6em;height:.17em;background:#fff;border:.045em solid var(--ink);border-bottom:0;border-radius:.1em .1em 0 0}
+.mark .s{border-radius:.12em .5em .5em .12em;padding-right:.3em}.mark b{font-weight:400}
+.hero p{display:table;margin:26px auto 0;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-size:clamp(15px,1.6vw,19px);max-width:44em}
+.duo{display:flex;justify-content:center;align-items:flex-end;gap:12vw;height:clamp(230px,34vw,440px);margin-top:28px}
+.duo img{height:100%;width:auto}.duo img+img{height:100%}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:4px solid var(--ink);display:flex;gap:8px;overflow-x:auto;padding:10px var(--pad);scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:700;font-size:15px;padding:9px 14px;border-radius:10px;border:3px solid transparent}
+nav a:hover{border-color:var(--ink)}nav a:first-child{background:var(--red);border-color:var(--ink)}
+section{padding:clamp(36px,5vw,68px) var(--pad)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:24px}
+h2{font-size:clamp(42px,6vw,72px)}.head p{max-width:46em}
+#new{background:#FFD84D;border-bottom:4px solid var(--ink)}
+.tag{background:var(--ink);color:#fff;border-radius:8px;padding:5px 11px;font-weight:700;font-size:14px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.card{border:4px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;min-width:0}
+.card.wide{grid-column:span 2}
+.view{display:block;height:300px;border-bottom:4px solid var(--ink);padding:0;width:100%;border-width:0 0 4px;cursor:zoom-in;background:#f1f1f1}
+.view.red{background:var(--red)}.view.cyan{background:var(--cyan)}.view.ink{background:var(--ink)}
+.view img,.view video{width:100%;height:100%;object-fit:contain;display:block}.view.red img,.view.cyan img{padding:14px}
+.film{grid-row:span 2}.film .view{height:auto;flex:1 1 auto;aspect-ratio:9/14;min-height:0}.film .info{flex:none}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}.info h3{font-size:28px}
+.info small{color:#444;font-size:14px}.dl{margin-top:auto;align-self:flex-start;background:var(--cyan);border:3px solid var(--ink);border-radius:10px;padding:8px 14px;font-weight:700;font-size:15px;text-decoration:none}.dl:hover{background:var(--ink);color:#fff}
+.info small+.dl{margin-top:12px}
+.sw{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.sw button{font:700 17px Rubik;text-align:left;border:4px solid var(--ink);border-radius:16px;height:170px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;color:var(--ink)}.sw span{font-weight:400}
+.type{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:22px}.type div{border:4px solid var(--ink);border-radius:16px;padding:24px}
+.type .a{font:400 64px/1 Gochi}.type .b{font:700 44px/1.1 Rubik}.type p{margin-top:10px}
+section+section:not(#new){border-top:4px solid var(--ink)}
+dialog{margin:auto;border:4px solid var(--ink);border-radius:16px;padding:0;max-width:94vw;max-height:92vh;background:#e9e9e9}dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{display:block;max-width:92vw;max-height:88vh}dialog button{position:absolute;right:10px;top:10px;font:700 16px Rubik;background:#fff;border:3px solid var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer}
+footer{background:var(--ink);color:#fff;padding:36px var(--pad);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}footer b{font:400 30px/1 Gochi}
+@media(max-width:620px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card.wide,.film{grid-column:span 2}.view{height:200px}.film .view{height:auto;aspect-ratio:9/14}.info{padding:11px}.info h3{font-size:23px}.info small{font-size:13px}.duo{gap:4vw}.sw{grid-template-columns:1fr 1fr}.sw button{height:130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><h1 class="mark" aria-label="Tab & Scroll"><span class="t">tab</span><b>&amp;</b><span class="s">scroll</span></h1>
+<p>Tab & Scroll is an original animation brand covering the internet, tech and finance stories that define the moment. This is the official brand kit.</p>
+<div class="duo"><img src="assets/thumb/tab-meltdown-l.webp" alt="Tab screaming at a computer"><img src="assets/thumb/scroll-horror-l.webp" alt="Scroll horrified by a phone"></div></header>
+<nav aria-label="Sections"></nav><main></main>
+<dialog><button>Close</button><img alt=""></dialog>
+<footer><b>too online to log off</b><span>@tabandscroll</span></footer>
+<script src="assets.js"></script><script src="sizes.js"></script>
+<script>
+const el=(h)=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild},nice=s=>s.replace(/&/g,'&amp;');
+const top_=Math.max(...ASSETS.map(a=>a[5])),newest=ASSETS.filter(a=>a[5]===top_),day=newest[0][4];
+const now=new Date(),iso=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+const label=(day===iso?'Today, ':'Added ')+new Date(day+'T12:00').toLocaleDateString('en',{day:'numeric',month:'long',year:'numeric'});
+function card([sec,file,title,bg]){const base=file.replace(/\.\w+$/,''),s=SIZES[file],film=file.endsWith('.mp4');
+ const wide=!film&&s.w/s.h>1.5;const c=el(`<article class="card ${film?'film':''} ${wide?'wide':''}">${film?`<div class="view ink"><video controls playsinline preload="none" poster="assets/thumb/${base}.webp" src="assets/full/${file}"></video></div>`:`<button class="view ${bg}" aria-label="View ${nice(title)}"><img loading="lazy" src="assets/thumb/${base}.webp" alt="${nice(title)}"></button>`}<div class="info"><h3>${nice(title)}</h3><small>${s.w} x ${s.h}, ${file.split('.').pop().toUpperCase()}, ${s.k}</small><a class="dl" href="assets/full/${file}" download>Download</a></div></article>`);
+ if(!film)c.querySelector('.view').onclick=()=>{const d=document.querySelector('dialog'),i=d.querySelector('img');i.src='assets/full/'+file;i.alt=title;i.style.background=bg=='red'?'#FF5A5A':bg=='cyan'?'#3DE0DC':'#fff';d.showModal()};return c}
+const main=document.querySelector('main'),nav=document.querySelector('nav');
+function sect(id,name,text,items,tag){const s=el(`<section id="${id}"><div class="head"><h2>${name}</h2>${tag?`<span class="tag">${tag}</span>`:''}<p>${text}</p></div><div class="grid"></div></section>`);items.forEach(a=>s.querySelector('.grid').append(card(a)));main.append(s);nav.append(el(`<a href="#${id}">${name}</a>`))}
+sect('new','New','The latest additions to the kit.',newest,label);
+for(const[id,n,t]of SECTIONS){const items=ASSETS.filter(a=>a[0]===id);if(items.length)sect(id,n,t,items);if(id==='logo'){
+ main.append(el(`<section id="colour"><div class="head"><h2>Colour and type</h2><p>Red belongs to Tab. Cyan belongs to Scroll. Tap a colour to copy its code.</p></div><div class="sw">${[['Meltdown red','#FF5A5A'],['Glow cyan','#3DE0DC'],['Ink','#111111'],['Paper','#FFFFFF']].map(([n,h])=>`<button data-h="${h}" style="background:${h};${n=='Ink'?'color:#fff':''}">${n}<span>${h}</span></button>`).join('')}</div><div class="type"><div><span class="a">Gochi Hand</span><p>Titles, jokes and captions.</p></div><div><span class="b">Rubik</span><p>Facts, dates and sources.</p></div></div></section>`));nav.append(el('<a href="#colour">Colour and type</a>'))}}
+document.querySelectorAll('.sw button').forEach(b=>b.onclick=async()=>{const s=b.querySelector('span');try{await navigator.clipboard.writeText(b.dataset.h);s.textContent='Copied'}catch{s.textContent=b.dataset.h}setTimeout(()=>s.textContent=b.dataset.h,1200)});
+const d=document.querySelector('dialog');d.onclick=e=>{if(e.target.tagName!='IMG')d.close()};
+</script></body></html>
