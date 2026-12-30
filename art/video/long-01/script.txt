@@ -1,0 +1,101 @@
+# Why It Sucks to Be a Full-Time Crypto Trader
+# id | who | text. One recording per "== group" and speaker.
+== A
+a1|B|[whispers] it's 3:47 in the morning.
+a2|B|i am up... forty dollars.
+a3|B|i have been awake since tuesday.
+a4|B|[nervous] this is my job now. i chose this.
+== B
+b1|B|[nervous] okay. let's go back. six months ago, i was normal.
+b2|B|i had a desk. i had a chair that went up and down. i had a little plant. his name was gary.
+b3|B|then one lunch break, i put two hundred dollars into a coin with a frog on it. i don't know why. he looked nice.
+b4|B|and by the time i finished my sandwich... it was nine hundred.
+b5|B|[excited] NINE hundred dollars! for eating!
+b6|B|[breathless] so i did the maths. if one sandwich is seven hundred dollars... and i eat three times a day...
+b7|B|[whispers] why am i working here.
+b8|S|And what's your plan, exactly?
+b9|B|[nervous] ...sandwiches.
+b10|B|so i took gary. and i left.
+== C
+c1|B|[nervous] problem one. it never closes.
+c2|B|the normal stock market has opening hours. there's a bell. the bell rings, and everybody goes home and remembers they have children.
+c3|B|crypto doesn't have a bell. it's open at night. it's open on sunday. it's open on christmas.
+c4|B|[whispers] it was open during my cousin's wedding. i know, because i was under the table.
+c5|B|[nervous] somebody, somewhere, is always awake. and they are always selling.
+c6|B|[tired] so i stopped sleeping. i do naps now. twenty minutes, with the phone on my chest, so if the price falls, it wakes up my heart first.
+c7|B|my doctor has asked me to stop describing my heartbeat... as bullish.
+== D
+d1|B|[nervous] problem two. you can't explain it to anyone.
+d2|C|[warmly] So, sweetheart. What do you sell?
+d3|B|nothing, mum.
+d4|C|[confused] Oh. So what do you buy?
+d5|B|also... kind of nothing.
+d6|C|And they pay you for this?
+d7|B|[softly] sometimes i pay them.
+d8|C|[flatly] Your cousin is a dentist.
+d9|B|[sighs] i know, mum.
+== E
+e1|B|[nervous] problem three. the good days.
+e2|B|[excited] one morning i made eleven hundred dollars before breakfast. ELEVEN hundred! i was a genius. i bought sunglasses. i called the postman chief.
+e3|T|[smug] Rule number one, dear boy. Never be poor.
+e4|B|thank you, monty.
+e5|B|[nervous] by lunch, i'd lost nine hundred. by dinner, i'd lost the other two.
+e6|B|and the sunglasses were forty.
+e7|B|[sad] so on the best day of my entire career... i lost forty dollars.
+== F
+f1|B|[nervous] problem four. leverage. i'll explain it with a ladder.
+f2|B|this is you, with a hundred dollars. you're on the ground. if you fall over, you're fine. you're already there.
+f3|B|then a website says, hey. do you want to trade like you have TEN THOUSAND? just tap here.
+f4|B|[excited] and up you go! now if the price goes up one percent, you double your money!
+f5|B|[nervous] and if it goes down one percent...
+f6|B|[softly] ...you don't have a ladder anymore.
+f7|B|[nervous] one percent. that's nothing. it moves one percent when somebody sneezes.
+f8|B|and nobody calls you. you just get an email. your position has been closed. like it was a shop.
+== G
+g1|B|[nervous] problem five. everybody is an expert. after it happens.
+g2|B|this is wick. wick draws lines. he drew nine lines on this chart, and one of them was right. that's the only one he talks about.
+g3|B|then there's the guy with the signals group. he's always holding a steering wheel. i have never seen the car move.
+g4|B|he sells a course. it's four hundred dollars.
+g5|B|[whispers] and one night i thought... what if the course is the trade.
+== H
+h1|B|[softly] okay. serious for a second. i looked up the real numbers. i shouldn't have.
+h2|B|researchers in brazil followed thousands of people who tried to day trade for a living. this was the normal market. the one with the bell.
+h3|B|of the ones who kept going for more than three hundred days... ninety-seven percent lost money.
+h4|B|about one in a hundred made more than minimum wage.
+h5|B|so put a hundred of us in a room. one of us is going to be okay. and every single person in that room... thinks it's them.
+h6|B|[whispers] i thought it was me.
+== I
+i1|B|[softly] so. tuesday.
+i2|B|i had four thousand dollars in. all of it. i was being careful. i set an alarm, and i closed my eyes.
+i3|B|[whispers] forty minutes.
+i4|B|[trembling voice] the price fell, took everything i had... and then went straight back up. like it only came down for me.
+i5|B|if you look at the chart from that night, you can hardly see it. it's one thin little line.
+i6|B|[sad] that's my rent.
+i7|B|[tired] so i stayed up for three days, trying to win it back. which is how we got here. 3:47 in the morning. up forty dollars.
+i8|B|[whispers] only three thousand, nine hundred and sixty to go.
+== J
+j1|B|[softly] i didn't tell anyone. you never tell anyone. you just say, i'm good, i'm just busy.
+j2|B|but topp knew. topp has lost more than all of us. he didn't say i told you so. he just turned up. with noodles.
+j3|G|[warmly] You want the egg?
+j4|B|[softly] ...yeah.
+j5|B|[warmly] we didn't look at a phone for one whole hour. best trade i made all year.
+== K
+k1|B|[nervous] the next day, i did the thing every trader is scared of. [whispers] i added it all up.
+k2|B|[nervous] six months. fourteen hours a day. every win. every loss. every fee.
+k3|B|i was down four thousand, six hundred and twelve dollars.
+k4|B|so if you do it per hour... i was PAYING one dollar eighty an hour. to have a job.
+k5|B|[softly] gary did nothing for six months. and gary grew two leaves.
+== L
+l1|B|[nervous] and then there's march. march bought some once, because he liked the logo. then he forgot.
+l2|B|march. how much have you made?
+l3|M|[flat, calm] is that still on?
+l4|B|[sighs] he's up three hundred percent.
+== M
+m1|B|[softly] so why does it suck to be a full-time crypto trader?
+m2|B|it's not the money. okay. it's a bit the money.
+m3|B|it's that you're never off. you're at dinner, but you're not at dinner. you're asleep, but you're not asleep. you leave your boss... and you get a worse one. it's a line. and it never once says good job.
+m4|B|[warmly] anyway. i'm okay now. i sleep. i deleted the app.
+m5|B|[whispers] ...i moved the app. it's on the second page.
+m6|B|[nervous] and tomorrow, i've got a job interview.
+m7|S|[calm, polite] So. Where do you see yourself in five years?
+m8|B|[whispers] if you're still here... go to sleep.

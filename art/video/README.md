@@ -23,3 +23,14 @@ then the same ffmpeg line. Voices: Bullgy is A (Timmy), March is C (Axel, `RIxlk
 ## Short 3, "below mint"
 
 Same steps with `below_mint.cjs` and `below_mint_sound.py`. The hat NFT is the `card` function; the staircase gets one step per price (`N`, `hopT`).
+
+## Long 1, "why it sucks to be a full-time crypto trader" (16:9)
+
+Everything is in `long-01/`. `script.txt` holds the lines, `timeline.py` places every line and word (`PRE` = silence before a line), `wide.cjs` is the stage, `sets.cjs` the rooms and props, `part1..4.cjs` the shots, `sound.py` the mix, `thumb.cjs` the thumbnail, `post.md` the title and description.
+
+```
+cd long-01 && python3 timeline.py
+node long.cjs <gochi.woff2> <luckiest.woff2> frames        # add "12,40.5" or "200-300" for part of it
+python3 sound.py sound.wav
+```
+Shots start from word times, so a changed line moves its shots and sounds with it. The full render can be split into ranges and run side by side.
