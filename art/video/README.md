@@ -34,3 +34,6 @@ node long.cjs <gochi.woff2> <luckiest.woff2> frames        # add "12,40.5" or "2
 python3 sound.py sound.wav
 ```
 Shots start from word times, so a changed line moves its shots and sounds with it. The full render can be split into ranges and run side by side.
+
+## Short 4: the interview
+`VW=1080 VH=1920 FONTS=<@fontsource folder> bash short.sh interview.cjs <outdir> 0-25`, sound `python3 interview_sound.py sound.wav`. Frames are named `f%05d.jpg`. It uses the long video's stage (`long-01/wide.cjs`) turned upright. Post text: `short-04/post.md`. Who speaks with which voice: `cast/cast.md`.

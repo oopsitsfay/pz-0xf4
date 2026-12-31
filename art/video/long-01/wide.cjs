@@ -1,7 +1,7 @@
 // Widescreen stage for long videos: timeline lookups, camera, captions, acting helpers, frame renderer.
 const fs=require('fs');const g=require('../stage.cjs');const traits=require('../../nft/traits.cjs');
 const {bullgy,kf,lerp,clamp,ease,mix,f1,L,K,GRN,RED,TAU,osc,tremble,blink,follow,FPS}=g;const {sin,cos,PI,abs,floor,min,max}=Math;
-const W=1920,H=1080,LIME='#c8ff3d',GOLD='#ffc933',DARK='#0d1f14';
+const W=+process.env.VW||1920,H=+process.env.VH||1080,LIME='#c8ff3d',GOLD='#ffc933',DARK='#0d1f14';
 const TL=JSON.parse(fs.readFileSync(__dirname+'/timeline.json'));const LN=Object.fromEntries(TL.lines.map(l=>[l.id,l]));
 const S=id=>LN[id].t,E=id=>LN[id].e;const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const wd=(id,w,n=0)=>{const x=LN[id].words.filter(q=>norm(q[0])==norm(w))[n];if(!x)throw Error(id+' has no '+w);return x[1]};
@@ -19,7 +19,7 @@ const p01=(t,a,b)=>clamp((t-a)/(b-a));const pop=(t,a,d=.35)=>t<a?0:ease.el(clamp
 const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
 const rays=(c,a,x=960,y=540,n=20)=>rep(n,i=>{const q=i*TAU/n+a,b=q+TAU/n/2;return `<path d="M${x} ${y}L${f1(x+2400*cos(q))} ${f1(y+2400*sin(q))}L${f1(x+2400*cos(b))} ${f1(y+2400*sin(b))}z" fill="${c}"/>`});
 // camera: looks at (x,y) with zoom z
-const cam=(x,y,z,s,r=0)=>`<g transform="translate(960 540) scale(${z.toFixed(4)}) ${r?`rotate(${f1(r)})`:''} translate(${f1(-x)} ${f1(-y)})">${s}</g>`;
+const cam=(x,y,z,s,r=0)=>`<g transform="translate(${W/2} ${H/2}) scale(${z.toFixed(4)}) ${r?`rotate(${f1(r)})`:''} translate(${f1(-x)} ${f1(-y)})">${s}</g>`;
 const shakeCam=(t,a)=>tremble(t,a);
 // ---- actors ----
 let N=0;const env=TL.env;
@@ -57,7 +57,7 @@ const GROUPS=TL.lines.flatMap(l=>{const o=[];let c=[];const flush=()=>{if(c.leng
 const caption=(t,hide,y=962)=>GROUPS.filter(q=>t>=q.a&&t<q.b&&!hide.has(q.id)).map(q=>`<div style="position:absolute;left:0;width:${W}px;top:${y}px;text-align:center;font:62px/1.1 G;color:${CC[q.who]};-webkit-text-stroke:15px #111;paint-order:stroke fill;white-space:nowrap">${q.c.map(([w,a])=>`<span style="display:inline-block;margin:0 .13em;opacity:${t>=a-.04?1:0};transform:scale(${(.7+.3*ease.back(clamp((t-a+.04)/.14))).toFixed(3)})">${w.toLowerCase()}</span>`).join('')}</div>`).join('');
 const slam=(s,t,at,x,y,sz,c='#fff',r=-3)=>t<at?'':tr(x,y,2.2-1.2*ease.back(clamp((t-at)/.2)),r+osc(t,1.8,at*5)*1.2,tx(0,sz*.36,sz,s,c,{st:sz*.2}));
 // ---- whole frame ----
-const wrap=(o,html,i,boilA=5)=>{const b=floor(i/4)%4;return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;inset:0;font-family:G"><defs><filter id="wob" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}" color-interpolation-filters="sRGB"><feImage href="noise${b}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="${boilA*3.4}" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#wob)">${tr(960,540,1.012,`<g transform="translate(-960 -540)">${o}</g>`)}</g></svg>${html}`};
+const wrap=(o,html,i,boilA=5)=>{const b=floor(i/4)%4;return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;inset:0;font-family:G"><defs><filter id="wob" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}" color-interpolation-filters="sRGB"><feImage href="noise${b}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="${boilA*3.4}" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#wob)">${tr(W/2,H/2,1.012,`<g transform="translate(${-W/2} ${-H/2})">${o}</g>`)}</g></svg>${html}`};
 async function render(frame,END,[F1,F2,OUT,ONLY,Q='92']){const {chromium}=require('playwright');const css=`<style>@font-face{font-family:G;src:url(data:font/woff2;base64,${fs.readFileSync(F1).toString('base64')})}@font-face{font-family:T;src:url(data:font/woff2;base64,${fs.readFileSync(F2).toString('base64')})}body{margin:0;overflow:hidden;background:#000}</style>`;
  fs.mkdirSync(OUT,{recursive:true});let list;if(ONLY&&ONLY.includes('-')){const [a,b]=ONLY.split('-').map(Number);list=[];for(let i=Math.round(a*FPS);i<Math.min(Math.round(b*FPS),Math.round(END*FPS));i++)list.push(i)}else list=ONLY?ONLY.split(',').map(x=>Math.round(+x*FPS)):[...Array(Math.round(END*FPS)).keys()];
  list=list.filter(i=>ONLY&&!ONLY.includes('-')||!fs.existsSync(`${OUT}/f${String(i).padStart(5,'0')}.jpg`));let q=0;const b=await chromium.launch();const t0=Date.now();
