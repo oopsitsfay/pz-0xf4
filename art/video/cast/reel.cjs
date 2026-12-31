@@ -1,0 +1,10 @@
+// node reel.cjs <gochi.woff2> <luckiest.woff2> <outdir> [times] : every voice of the cast, one after the other
+const Z=require('../long-01/sets.cjs');const {R,B,O,L,K,tx,tr,rays,act,st,X,WHO,osc,pop,wrap,render,clamp,GRN,LIME,GOLD}=Z;const D=require('./reel.json');
+const BG={bullgy:['#7cc4ff','#8fd0ff'],march:['#b9a6ff','#c5b5ff'],topp:['#39406b','#40477a'],monty:['#6b2a3d','#763246'],mum:['#ff9ecb','#ffb0d5'],boss:['#b7a9d6','#c2b5de'],wick:['#ffcf8c','#ffd9a0'],soon:['#7fe7d9','#94eee2'],stone:['#c98a50','#d39a63'],barnaby:['#8fdc7a','#a0e58d']};
+const look=(w)=>w=='mum'||w=='boss'?{...WHO[w]}:w=='barnaby'?{skin:'#b07a4a',hat:'Just The Curl',curl:0}:{who:w};
+const ears=()=>({back:O(300,190,84,'#b07a4a',11)+O(716,190,84,'#b07a4a',11)+O(300,190,40,'#e8b98a',7)+O(716,190,40,'#e8b98a',7)});
+const frame=(t,i)=>{let c=D.c[0];for(const x of D.c)if(t>=x.s)c=x;const e=q=>{const k=Math.floor((q-c.t)*30);return c.env[k]||0};const w=c.who,sm=w=='barnaby'?.62:.95;const [a,b]=BG[w];const u=t-c.s;
+ const mood={wick:'calm',soon:'happy',stone:'calm',barnaby:'soft',bullgy:'nervous',march:'calm',topp:'soft',monty:'calm',mum:'happy',boss:'calm'}[w];
+ const ch=act(q=>st(q,mood,0,{...look(w),open:e(q),wide:.75+.2*osc(q,2.4),rot:2.5*osc(q,.6),look:[.25*osc(q,.3),0],star:0,...(w=='stone'?{lid:.42,rest:'flat'}:w=='march'?{rest:'flat'}:{}),L:{x:170,y:660,a:125},R:{x:860,y:640-40*e(q),a:55}}),t,1290,w=='barnaby'?640:530,sm*(.9+.1*pop(t,c.s)),{extra:w=='mum'?X.mum():w=='boss'?X.boss():w=='barnaby'?ears():undefined});
+ return wrap(R(0,0,1920,1080,a)+rays(b,t*.06,1290,600)+ch+tr(500,330,1,tx(0,0,190,w,'#fff',{f:'G',st:34}))+(c.opt?tr(500,560,.6+.4*pop(t,c.s+.08),-4,B(-210,-120,420,240,c.opt=='a'?LIME:GOLD,40,14)+tx(0,62,190,c.opt.toUpperCase(),'#111')):tr(500,520,1,B(-190,-56,380,112,GRN,56,11)+tx(0,24,64,(w=='bullgy'||w=='march')?'locked in':'in use','#fff',{f:'G',st:12}))),`<div style="position:absolute;left:60px;width:1800px;bottom:56px;text-align:center;font:74px/1.1 G;color:#fff;-webkit-text-stroke:14px #111;paint-order:stroke fill">${c.text}</div>`,i)};
+render(frame,D.end,process.argv.slice(2));
