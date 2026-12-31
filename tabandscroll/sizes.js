@@ -43,4 +43,5 @@ const SIZES={
 "tab-meltdown.png":{w:1056,h:1440,k:"813 KB"},
 "tab-standing.png":{w:1056,h:1500,k:"697 KB"},
 "tab-tired.png":{w:693,h:1440,k:"370 KB"},
+"youtube-banner.png":{w:2560,h:1440,k:"1.1 MB"},
 };
