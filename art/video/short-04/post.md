@@ -1,18 +1,14 @@
-# Short 4: the interview
+# Short 4: the gap
 
-**Title:** where do you see yourself in 5 years 😭
+**Title:** "there's a two year gap in your CV" 💀
 
 **Description:**
-my brain had one job.
+he told them the truth. well. he said "investing".
 
-it gave me every song from 2009, a wifi password from a house i don't live in, and that time i told a waiter "you too".
+what's the real reason for the gap in yours? no judgement here 👇
 
-what's in your third drawer? be honest 👇
+#shorts #animation #jobinterview #adulting #bullgy
 
-follow bullgy. he starts monday.
-
-#shorts #animation #jobinterview #relatable #bullgy
-
-**First comment (pin it):** mine is waving back at someone who was waving at the person behind me. your turn.
+**First comment (pin it):** what do you tell people you were doing in 2023?
 
 **Playlist:** bullgy gets a job
