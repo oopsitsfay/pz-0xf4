@@ -13,6 +13,7 @@ const SECTIONS=[
  ["board","Brand board","The whole identity on one page."]];
 // [section, file, title, background, date, batch]
 const ASSETS=[
+ ["video","ep01-after-the-wedding.mp4","Episode 1: After the Wedding","ink","2026-12-30",3],
  ["video","tab-and-scroll-intro.mp4","Channel intro","ink","2026-12-29",2],
  ["logo","logo.png","Main logo","paper","2026-12-29",1],
  ["characters","tab-tired.png","Tab, tired","red","2026-12-29",1],
@@ -38,6 +39,14 @@ const ASSETS=[
  ["highlights","highlight-scroll.png","Scroll","paper","2026-12-29",1],
  ["highlights","highlight-episodes.png","Episodes","paper","2026-12-29",1],
  ["highlights","highlight-sources.png","Sources","paper","2026-12-29",1],
+ ["stills","ep1-march.jpg","Ep 1, first day at work","paper","2026-12-30",3],
+ ["stills","ep1-chip.jpg","Ep 1, the chip","paper","2026-12-30",3],
+ ["stills","ep1-daughter.jpg","Ep 1, the daughter","paper","2026-12-30",3],
+ ["stills","ep1-wedding.jpg","Ep 1, the wedding","paper","2026-12-30",3],
+ ["stills","ep1-tests.jpg","Ep 1, failing tests","paper","2026-12-30",3],
+ ["stills","ep1-meltdown.jpg","Ep 1, meltdown","paper","2026-12-30",3],
+ ["stills","ep1-invite.jpg","Ep 1, the invitation","paper","2026-12-30",3],
+ ["stills","ep1-tiny-guest.jpg","Ep 1, a tiny guest","paper","2026-12-30",3],
  ["stills","scene-world.jpg","The world that never logs off","paper","2026-12-29",2],
  ["stills","scene-title.jpg","Title card","paper","2026-12-29",2],
  ["stills","scene-internet.jpg","The internet","paper","2026-12-29",2],
