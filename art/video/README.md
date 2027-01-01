@@ -37,3 +37,6 @@ Shots start from word times, so a changed line moves its shots and sounds with i
 
 ## Short 4: the gap
 `VW=1080 VH=1920 FONTS=<@fontsource folder> bash short.sh gap.cjs <outdir> 0-61.8`, sound `python3 gap_sound.py sound.wav`. Frames are named `f%05d.jpg`. Post text: `short-04/post.md`. Look: steady lines, one real room with light and depth, one plain subtitle strip, one story per Short. `interview.cjs` is the first version, not used. Voices: `cast/cast.md`.
+
+## Short 5: dear me
+`letter.cjs` (pictures, borrows its helpers from `gap.cjs`), `letter_sound.py` (sound), `letter_vo.json` (where each line of speech sits, used by both). Output and caption in `short-05/`. Same render steps as Short 4.
