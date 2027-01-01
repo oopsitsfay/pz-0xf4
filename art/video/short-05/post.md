@@ -1,4 +1,6 @@
-# Short 5: dear me (not posted yet)
+# Short 5: dear me
+
+Posted 1 Jan 2027, 21:00 UTC: https://www.youtube.com/shorts/7Ox_YLoj0EU
 
 File: `dear-me.mp4` (64.6 s). Made by `../letter.cjs`, `../letter_sound.py`, timings in `../letter_vo.json`. Why it is written this way: `../viral-notes.md`.
 
