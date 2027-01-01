@@ -13,6 +13,7 @@ const SECTIONS=[
  ["board","Brand board","The whole identity on one page."]];
 // [section, file, title, background, date, batch]
 const ASSETS=[
+ ["video","ep02-back-up-the-car.mp4","Episode 2: Back Up The Car, Man","ink","2027-01-01",5],
  ["video","ep01-after-the-wedding.mp4","Episode 1: After the Wedding","ink","2026-12-30",3],
  ["video","tab-and-scroll-intro.mp4","Channel intro","ink","2026-12-29",2],
  ["logo","logo.png","Main logo","paper","2026-12-29",1],
@@ -40,6 +41,14 @@ const ASSETS=[
  ["highlights","highlight-scroll.png","Scroll","paper","2026-12-29",1],
  ["highlights","highlight-episodes.png","Episodes","paper","2026-12-29",1],
  ["highlights","highlight-sources.png","Sources","paper","2026-12-29",1],
+ ["stills","ep2-shout.jpg","Ep 2, the shout","paper","2027-01-01",5],
+ ["stills","ep2-crowd.jpg","Ep 2, the crowd","paper","2027-01-01",5],
+ ["stills","ep2-car.jpg","Ep 2, the polite car","paper","2027-01-01",5],
+ ["stills","ep2-pigeon.jpg","Ep 2, the pigeon","paper","2027-01-01",5],
+ ["stills","ep2-shrug.jpg","Ep 2, the shrug","paper","2027-01-01",5],
+ ["stills","ep2-beach.jpg","Ep 2, the beach path","paper","2027-01-01",5],
+ ["stills","ep2-bicycle.jpg","Ep 2, the bicycle","paper","2027-01-01",5],
+ ["stills","ep2-logo.jpg","Ep 2, nobody is driving","paper","2027-01-01",5],
  ["stills","ep1-march.jpg","Ep 1, first day at work","paper","2026-12-30",3],
  ["stills","ep1-chip.jpg","Ep 1, the chip","paper","2026-12-30",3],
  ["stills","ep1-daughter.jpg","Ep 1, the daughter","paper","2026-12-30",3],
