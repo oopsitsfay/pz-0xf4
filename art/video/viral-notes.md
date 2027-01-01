@@ -23,3 +23,4 @@ About 40 recent Shorts, 15K to 11.5M views.
 5. **Caption is for the people who already stayed.** Several million-view Shorts have none, so it does not bring views. First line = a second joke. Then one easy question. Then one reason to subscribe.
 6. **Reason to subscribe = what comes next**, never just "subscribe".
 7. **3 to 5 hashtags:** #shorts, the topic, #relatable, #animation, #bullgy. YouTube shows up to three by the title. Skip #viral, #fyp and off-topic tags.
+8. **Cover picture:** one big character in the middle and a few words that say the situation. Nine of the ten covers checked have words on them; only the baby one has none. (Covers, not always the exact first frame.)
