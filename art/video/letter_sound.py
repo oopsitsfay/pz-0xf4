@@ -2,7 +2,7 @@
 from synth import *
 import os,json
 H=os.path.dirname(os.path.abspath(__file__));V=H+'/voices/'
-D=62.6;m=np.zeros(int(D*SR));vo=np.zeros(int(D*SR));Q=lambda t,x,g:put(m,t,x,g)
+D=64.6;m=np.zeros(int(D*SR));vo=np.zeros(int(D*SR));Q=lambda t,x,g:put(m,t,x,g)
 def room(a,b,g=.03):Q(a,fade(noise(b-a,70,260),.05,.05),g)
 def chord(t,fs,g,d=.9):
     for i,f in enumerate(fs):Q(t+i*.02,tone(f,d,4,(1,.45,.25,.12)),g)
@@ -12,7 +12,7 @@ def pen(a,b,g=.1,f=6.5):
 # cuts into the golden man: a bright hit. cuts out of him: everything stops
 for t in (0,6,10.05,21,22.6):chord(t,[262,330,392,523],.085);Q(t,thud(),.3)
 for t in (3.1,7.85,12.1):Q(t,sweep(420,150,.3)*np.hanning(int(.3*SR)),.16)
-room(3.1,6);room(7.85,10.05);room(12.1,19.5);room(19.5,21);room(25.3,31.3,.035);room(31.3,41.1,.045);room(41.1,62.2,.03)
+room(3.1,6);room(7.85,10.05);room(12.1,19.5);room(19.5,21);room(25.3,31.3,.035);room(31.3,41.1,.045);room(41.1,64.4,.03)
 Q(4.3,fade(noise(.45,900,4200)*(.5+.5*np.sin(2*np.pi*15*T(.45))),.05,.1),.13);Q(5.2,tick(1700),.1) # slurp, the bill
 for k in range(9):Q(6+k*.192,thud(),.11)
 for t in (8.0,8.35,8.7,9.05):Q(t,sweep(900,760,.16)*np.hanning(int(.16*SR)),.05)
@@ -44,7 +44,7 @@ def song(f,ss,a,b,l,fi,fo):
 # the tune only plays while he is golden; it picks up where it stopped
 ss=0
 for a,b in ((0,3.1),(6,7.85),(10.05,12.1),(21,25.3)):song('comedy.mp3',ss,a,b,.06,.03,.04);ss+=b-a
-song('soft.mp3',0,38.2,62.3,.05,2.5,1.2)
+song('soft.mp3',0,38.2,64.5,.05,2.5,1.4)
 L=json.load(open(H+'/letter_vo.json'));G=dict(smug=.16,now=.15,quiet=.135,march=.15)
 for k,c in L.items():voice(vo,V+f'05-{k}.mp3',[(*x,G[k]) for x in c])
 master(m,vo,sys.argv[1])
