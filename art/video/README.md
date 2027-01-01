@@ -36,4 +36,4 @@ python3 sound.py sound.wav
 Shots start from word times, so a changed line moves its shots and sounds with it. The full render can be split into ranges and run side by side.
 
 ## Short 4: the gap
-`VW=1080 VH=1920 FONTS=<@fontsource folder> bash short.sh gap.cjs <outdir> 0-24.4`, sound `python3 gap_sound.py sound.wav`. Frames are named `f%05d.jpg`. Post text: `short-04/post.md`. Look: steady lines, one real room with light and depth, one plain subtitle strip, one story per Short. `interview.cjs` is the first version, not used. Voices: `cast/cast.md`.
+`VW=1080 VH=1920 FONTS=<@fontsource folder> bash short.sh gap.cjs <outdir> 0-61.8`, sound `python3 gap_sound.py sound.wav`. Frames are named `f%05d.jpg`. Post text: `short-04/post.md`. Look: steady lines, one real room with light and depth, one plain subtitle strip, one story per Short. `interview.cjs` is the first version, not used. Voices: `cast/cast.md`.
