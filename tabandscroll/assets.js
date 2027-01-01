@@ -41,6 +41,7 @@ const ASSETS=[
  ["highlights","highlight-scroll.png","Scroll","paper","2026-12-29",1],
  ["highlights","highlight-episodes.png","Episodes","paper","2026-12-29",1],
  ["highlights","highlight-sources.png","Sources","paper","2026-12-29",1],
+ ["stills","ep2-hook.jpg","Ep 2, the scream","paper","2027-01-01",5],
  ["stills","ep2-shout.jpg","Ep 2, the shout","paper","2027-01-01",5],
  ["stills","ep2-crowd.jpg","Ep 2, the crowd","paper","2027-01-01",5],
  ["stills","ep2-car.jpg","Ep 2, the polite car","paper","2027-01-01",5],
