@@ -13,6 +13,7 @@ const SECTIONS=[
  ["board","Brand board","The whole identity on one page."]];
 // [section, file, title, background, date, batch]
 const ASSETS=[
+ ["video","ep03-wont-move.mp4","Episode 3: Won't Move!","ink","2027-01-02",6],
  ["video","ep02-back-up-the-car.mp4","Episode 2: Back Up The Car, Man","ink","2027-01-01",5],
  ["video","ep01-after-the-wedding.mp4","Episode 1: After the Wedding","ink","2026-12-30",3],
  ["video","tab-and-scroll-intro.mp4","Channel intro","ink","2026-12-29",2],
@@ -41,6 +42,17 @@ const ASSETS=[
  ["highlights","highlight-scroll.png","Scroll","paper","2026-12-29",1],
  ["highlights","highlight-episodes.png","Episodes","paper","2026-12-29",1],
  ["highlights","highlight-sources.png","Sources","paper","2026-12-29",1],
+ ["stills","ep3-thumbnail.jpg","Ep 3 thumbnail","paper","2027-01-02",6],
+ ["stills","ep2-thumbnail.jpg","Ep 2 thumbnail","paper","2027-01-02",6],
+ ["stills","ep3-welcome.jpg","Ep 3, the New Year welcome","paper","2027-01-02",6],
+ ["stills","ep3-asleep.jpg","Ep 3, asleep at the wheel","paper","2027-01-02",6],
+ ["stills","ep3-44.jpg","Ep 3, forty-four taxis","paper","2027-01-02",6],
+ ["stills","ep3-drawbridge.jpg","Ep 3, the drawbridge","paper","2027-01-02",6],
+ ["stills","ep3-people.jpg","Ep 3, people power","paper","2027-01-02",6],
+ ["stills","ep3-meltdown.jpg","Ep 3, people?!","paper","2027-01-02",6],
+ ["stills","ep3-patience.jpg","Ep 3, five more minutes","paper","2027-01-02",6],
+ ["stills","ep3-loading.jpg","Ep 3, still loading","paper","2027-01-02",6],
+ ["stills","ep3-butler.jpg","Ep 3, meet the butler","paper","2027-01-02",6],
  ["stills","ep2-hook.jpg","Ep 2, the scream","paper","2027-01-01",5],
  ["stills","ep2-welcome.jpg","Ep 2, the welcome","paper","2027-01-01",5],
  ["stills","ep2-interrupted.jpg","Ep 2, very demure","paper","2027-01-01",5],
